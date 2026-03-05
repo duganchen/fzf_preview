@@ -32,10 +32,13 @@ The common.conf file has settings that I'd want for every game. It contains this
 
     [sdl]
     fullscreen = true
-    vsync = yield
+    vsync = on
 
     [fluidsynth]
-    soundfont = Reality_GMGS_falcomod.sf2
+    soundfont = GeneralUser-GS.sf2 55
+    fsynth_chorus = 4 0.55 0.36 3.6 sine
+    fsynth_reverb = 0.5 0.3 0.8 0.7
+    fsynth_filter = off
 
 My DOSBOX conf file for Eric the Unready, to use as our example, looks like this:
 
@@ -68,6 +71,6 @@ As you can see, this uses:
 * [fzf](https://junegunn.github.io/fzf/)
 * DOSBox Staging from FlatHub
 * [kitty](https://sw.kovidgoyal.net/kitty/) (for image previews; I actually use Ghostty).
-* Soundfont from [Falcosoft](https://falcosoft.hu/softwares.html)
+* [GeneralUser GS](https://www.schristiancollins.com/generaluser) soundfont, with their recommended settings
 
 The box art is from mobygames. Everything works in FISH, which is what I use.
