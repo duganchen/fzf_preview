@@ -19,6 +19,8 @@ The "-i" flag indicates that your terminal supports image previews.
 
 You should have image previews for the movie and still image, and a normal preview for the third file.
 
+As it uses Kitty's "kittens" under the hood, Kitty *is* a dependency, even if you're using another terminal.
+
 ## Use Cases
 
 These are some of the uses I've found for it:
