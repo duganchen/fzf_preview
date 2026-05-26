@@ -1,5 +1,10 @@
 #!/usr/bin/env bash
 
+if [[ ! -d "$DOSROOT" ]]; then
+	echo Please set DOSROOT
+	exit 1
+fi
+
 cd "$DOSROOT"
 
 if fzf_can_show_image; then
@@ -18,7 +23,7 @@ fi
 if [[ "$game" != "" ]]; then
 	flatpak run io.github.dosbox-staging -conf ./common.conf -conf "./dosbox/$game.conf"
 
-    # Pretty sure I only want the MRU updated for interactive choices
+	# Pretty sure I only want the MRU updated for interactive choices
 	if [ $# -eq 0 ]; then
 		# And this is MRU.
 		# https://stackoverflow.com/a/67031431
