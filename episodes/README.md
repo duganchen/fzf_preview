@@ -2,9 +2,9 @@
 
 I have three Tom and Jerry Tales episodes. Filename are:
 
-* S01E01.mp4
-* S01E02.mp4
-* S01E03.mp4
+- S01E01.mp4
+- S01E02.mp4
+- S01E03.mp4
 
 Titles and screenshots would be more helpful, but I don't want to rename the files.
 

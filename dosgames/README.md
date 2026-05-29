@@ -8,21 +8,21 @@ I have two games set up: Eric the Unready, and Gateway 2: Homeworld.
 
 They're all in a directory named dos, whose tree looks like this:
 
-* dos
-    * boxart
-        * Eric the Unready.jpg
-        * Gateway 2 - Homeworld.jpg
-    * c
-        * ERIC/
-        * GATEWAY2/
-    * d
-        * ERIC.iso
-        * GATEWAY2.iso
-    * dosbox
-        * Eric the Unready.conf
-        * Gateway 2 - Homeworld.conf
-    * common.conf
-    * index.txt
+- dos
+  - boxart
+    - Eric the Unready.jpg
+    - Gateway 2 - Homeworld.jpg
+  - c
+    - ERIC/
+    - GATEWAY2/
+  - d
+    - ERIC.iso
+    - GATEWAY2.iso
+  - dosbox
+    - Eric the Unready.conf
+    - Gateway 2 - Homeworld.conf
+  - common.conf
+  - index.txt
 
 Let's assign the path to that dos directory to an environment variable named DOSROOT.
 
@@ -68,9 +68,10 @@ And then the "dosgames" script will give me the browser in the screenshot.
 
 As you can see, this uses:
 
-* [fzf](https://junegunn.github.io/fzf/)
-* DOSBox Staging from FlatHub
-* [kitty](https://sw.kovidgoyal.net/kitty/) (for image previews; I actually use Ghostty).
-* [GeneralUser GS](https://www.schristiancollins.com/generaluser) soundfont, with their recommended settings
+- [fzf](https://junegunn.github.io/fzf/)
+- DOSBox Staging from FlatHub
+- [kitty](https://sw.kovidgoyal.net/kitty/) (for image previews; I actually use Ghostty).
+- [GeneralUser GS](https://www.schristiancollins.com/generaluser) soundfont, with their recommended settings
 
 The box art is from mobygames. Everything works in FISH, which is what I use.
+
