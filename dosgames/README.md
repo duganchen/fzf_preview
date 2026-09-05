@@ -2,7 +2,7 @@
 
 ![screenshot](./screenshots/dos_game_launcher.png)
 
-No code here; just the recipe to create the DOS game launcher you see above.
+I have a dosgames script. It's part of the recipe to create the DOS game launcher you see above.
 
 I have two games set up: Eric the Unready, and Gateway 2: Homeworld.
 
@@ -32,7 +32,6 @@ The common.conf file has settings that I'd want for every game. It contains this
 
     [sdl]
     fullscreen = true
-    vsync = on
 
     [fluidsynth]
     soundfont = GeneralUser-GS.sf2
