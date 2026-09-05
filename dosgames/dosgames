@@ -5,7 +5,7 @@ if [[ ! -d "$DOSROOT" ]]; then
 	exit 1
 fi
 
-cd "$DOSROOT"
+cd "$DOSROOT" || exit 1
 
 if fzf_can_show_image; then
 	if [ $# -eq 0 ]; then
