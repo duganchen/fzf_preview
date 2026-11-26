@@ -1,7 +1,6 @@
 ## Steam Deck Setups
 
-These are intended to supplement the basic Steam Deck
-shortcuts, not replace them.
+These are intended to supplement the basic Steam Deck shortcuts, not replace them.
 
 ## Alien Rampage
 
@@ -61,8 +60,7 @@ It's Cursor, Enter and Space. Where Space is shoot. And ESC to pause.
 | dn right     | 3            | L5         |
 | Fire Weapons | SPACEBAR     | X          |
 
-Paddles are mapped to the numeric keypad keys to move diagonally.
-This seems to be the best way to do it.
+Paddles are mapped to the numeric keypad keys to move diagonally. This seems to be the best way to do it.
 
 ### Left TouchPad Radial Menu
 
@@ -143,15 +141,11 @@ Looks like it's the same setup as Pinball Dreams. But add X -> Space (you can nu
 
 ## Alone in the Dark
 
-X -> SPACEBAR
-D-Pad -> Cursors
+X -> SPACEBAR D-Pad -> Cursors
 
 ### Radial Menu
 
-Toggle FX -> s
-Toggle Music -> m
-Pause -> p
-Inventory -> i
+Toggle FX -> s Toggle Music -> m Pause -> p Inventory -> i
 
 ## Shannara
 
@@ -240,18 +234,12 @@ ESC is Freeze frame.
 
 ## Jazz Jackrabbit
 
-This is taken straight from what's onscreen on the GOG version.
-It's a bit different from what's in the CD-ROM version's manual.
+This is taken straight from what's onscreen on the GOG version. It's a bit different from what's in the CD-ROM version's
+manual.
 
-| Steam Deck  | Label   | Keyboard     |
-| ----------- | ------- | ------------ | --- |
-| D-Pad Left  | LEFT    | CURSOR LEFT  |
-| D-Pad Right | RIGHT   | CURSOR RIGHT |
-| D-Pad Up    | UP      | CURSOR UP    |     |
-| D-Pad Down  | DOWN    | CURSOR DOWN  |
-| A           | JUMP    | ALT          |
-| X           | FIRE    | SPACE        |
-| B           | SPECIAL | CTRL         |
+| Steam Deck | Label | Keyboard | | ----------- | ------- | ------------ | --- | | D-Pad Left | LEFT | CURSOR LEFT | |
+D-Pad Right | RIGHT | CURSOR RIGHT | | D-Pad Up | UP | CURSOR UP | | | D-Pad Down | DOWN | CURSOR DOWN | | A | JUMP |
+ALT | | X | FIRE | SPACE | | B | SPECIAL | CTRL |
 
 ## Thexder
 
@@ -385,8 +373,7 @@ That should be close enough to A Link to the Past.
 
 ## Raptor
 
-The manual just lists: Cursor keys to move the ship,
-Ctrl to fire, Alt to cycle weapons, Spacebar to bomb.
+The manual just lists: Cursor keys to move the ship, Ctrl to fire, Alt to cycle weapons, Spacebar to bomb.
 
 ## Prehistorik 2
 
