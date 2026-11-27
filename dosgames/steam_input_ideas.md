@@ -2,6 +2,19 @@
 
 These are intended to supplement the basic Steam Deck shortcuts, not replace them.
 
+I recommend starting DOSBOX Staging on the Steam Deck with the following boilerplate:
+
+    [sdl]
+    fullscreen = true
+    vsync = on
+
+    [render]
+    shader = interpolation/sharp
+    integer_scaling = off
+
+    [fluidsynth]
+    soundfont = "GeneralUser-GS.sf2"
+
 ## Alien Rampage
 
 This is all based on information in the game's menus.
@@ -386,3 +399,17 @@ The manual just lists: Cursor keys to move the ship, Ctrl to fire, Alt to cycle 
 | Sound ON/OFF           | F3       |
 
 Space bar to strike. Numpad 5 to look. Cursor keys to move
+
+## Realms of Chaos
+
+This is the game I used to test Steam Input ideas with DOSBOX Pure. Conclusion 1: set Steam Input up for RetroArch, and
+use the core's mapper to bind controller inputs to in-game actions (C64 and Amiga games have a similar "RetroPad
+Mappings screen"). Conclusion 2: Use DOSBOX Staging and Steam Input.
+
+Anyway, put F1-F10 on a radial menu on the left trackpad. SELECT is ESC and START is ENTER. The left stick is a D-Pad,
+where Up is PgUp and Down is PgDown (as per modern games like Dead Cells). Alt (Attack) is X. Ctrl (Jump) is A. Space
+(Switch Characters) is Y, because the North face button is the _Jonathan! Charlotte! Jonathan! Charlotte!_ key in
+Castlevania: Portrait of Ruin. The D-Pad is cursor keys, of course.
+
+Note that this standard Apogee keyboard control scheme is not GNOME-compatible, because Ctrl+Alt+cursor switches
+workspaces.
