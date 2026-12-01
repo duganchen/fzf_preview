@@ -15,6 +15,8 @@ I recommend starting DOSBOX Staging on the Steam Deck with the following boilerp
     [fluidsynth]
     soundfont = "GeneralUser-GS.sf2"
 
+For Steam Input, start with the Mouse Only template.
+
 ## Alien Rampage
 
 This is all based on information in the game's menus.
@@ -55,6 +57,8 @@ And that really just leaves ESCAPE (show menu) and ENTER (select menu option). U
 
 ## Silpheed
 
+### Idea 1
+
 Based on the manual:
 
 It's Cursor, Enter and Space. Where Space is shoot. And ESC to pause.
@@ -84,6 +88,10 @@ Paddles are mapped to the numeric keypad keys to move diagonally. This seems to 
 | LAST LEVEL    | F9       |
 | HIGHEST LEVEL | F10      |
 | EXIT GAME     | Shift+X  |
+
+### Idea 2
+
+This is a good game to set up to use a joystick. Then the left stick moves and, a face button shoots. Set up the radial menu, and SELECT send Esc.
 
 ## Epic Pinball
 
